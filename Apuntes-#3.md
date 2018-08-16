@@ -30,6 +30,11 @@ Son utilizadas para comunicaciones multicast (enviar un mensaje desde un host a 
 ### Grupo#5 dirección clase E
 
 Son direcciones experimentales y empiezan con 11111.
+
+## Direcciones classless (nueva forma de direccionamiento)
+
+En classless se elimina la idea de clases o grupos de IPs. Ya no se tiene un estandarizado de /8, /16, /24; esto puede variar con dependencia de las necesidades (200.3.192.12/22 indica que los 22 primeros bits son para la red y los 10 restantes son para el hots).
+
 ## Limitaciones de direccionamiento
 
 La principal limitación es que la cantidad de direcciones Ip soportadas por 32 bits se agotaron y están mal distribuidas.
